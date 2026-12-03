@@ -1,5 +1,24 @@
 # Changelog
 
+## [15.1.1](https://github.com/claranet/tfwrapper/compare/v15.1.0...v15.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency cachecontrol to &gt;=0.15.0,&lt;0.16.0 ([ebcc7c2](https://github.com/claranet/tfwrapper/commit/ebcc7c28250a3382beeb71fa4d67003267694592))
+* **deps:** update dependency cachecontrol to &gt;=0.15.0,&lt;0.16.0 ([a9bbbb9](https://github.com/claranet/tfwrapper/commit/a9bbbb9813814bf50b13e95cdb5e8e3b28e459ef))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency semver to v3.1.3 [security] ([#668](https://github.com/claranet/tfwrapper/issues/668)) ([c123185](https://github.com/claranet/tfwrapper/commit/c12318598cbccf59aa4808b09d57480fce44378d))
+* **deps:** update dependency uv to v0.13.10 ([16ae423](https://github.com/claranet/tfwrapper/commit/16ae42357da56ea23b0bea12f53fedd3f19e4558))
+* **deps:** update dependency uv to v0.13.10 ([017eeca](https://github.com/claranet/tfwrapper/commit/017eeca32310dbd1d6f03310b4474bee3f83b151))
+* **deps:** update dependency uv to v0.13.9 ([a1314df](https://github.com/claranet/tfwrapper/commit/a1314df2dd04e00dcef9c70a614284e7f4af6856))
+* **deps:** update dependency uv to v0.13.9 ([e3311f3](https://github.com/claranet/tfwrapper/commit/e3311f38e1d8453bb95e55239dbd41e19e833c57))
+* **deps:** update py-cov-action/python-coverage-comment-action action to v4.6 ([#663](https://github.com/claranet/tfwrapper/issues/663)) ([85b9473](https://github.com/claranet/tfwrapper/commit/85b9473a76116e60049124420cbba54ec824662b))
+* **deps:** update py-cov-action/python-coverage-comment-action action to v4.7 ([#667](https://github.com/claranet/tfwrapper/issues/667)) ([72c8685](https://github.com/claranet/tfwrapper/commit/72c86853587b6dc559c486cf609f1d74a82ebf20))
+
 ## [15.1.0](https://github.com/claranet/tfwrapper/compare/v15.0.2...v15.1.0) (2026-11-13)
 
 
