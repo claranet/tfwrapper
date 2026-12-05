@@ -1,5 +1,12 @@
 # Changelog
 
+## [15.1.2](https://github.com/claranet/tfwrapper/compare/v15.1.1...v15.1.2) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency semver to v3.1.3 [security] ([#670](https://github.com/claranet/tfwrapper/issues/670)) ([2bc4489](https://github.com/claranet/tfwrapper/commit/2bc4489ba8ec3001b069bb6a5a9c47c44cec4583))
+
 ## [15.1.1](https://github.com/claranet/tfwrapper/compare/v15.1.0...v15.1.1) (2026-12-03)
 
 
