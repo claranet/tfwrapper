@@ -1,5 +1,15 @@
 # Changelog
 
+## [15.1.2](https://github.com/claranet/tfwrapper/compare/v15.1.1...v15.1.2) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency python to v3.15.3 ([#674](https://github.com/claranet/tfwrapper/issues/674)) ([3015c1d](https://github.com/claranet/tfwrapper/commit/3015c1d1e7dee40eaeb712a7abb28f8e73a01e62))
+* **deps:** update dependency semver to v3.1.3 [security] ([#670](https://github.com/claranet/tfwrapper/issues/670)) ([2bc4489](https://github.com/claranet/tfwrapper/commit/2bc4489ba8ec3001b069bb6a5a9c47c44cec4583))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#675](https://github.com/claranet/tfwrapper/issues/675)) ([c7c5021](https://github.com/claranet/tfwrapper/commit/c7c5021d1fa30791f70ad993de9268cce98b74d3))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#676](https://github.com/claranet/tfwrapper/issues/676)) ([a21db8a](https://github.com/claranet/tfwrapper/commit/a21db8a0d99b49113837c84e6dd7448c112629ff))
+
 ## [15.1.1](https://github.com/claranet/tfwrapper/compare/v15.1.0...v15.1.1) (2026-12-03)
 
 
