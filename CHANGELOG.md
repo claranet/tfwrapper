@@ -1,5 +1,35 @@
 # Changelog
 
+## [16.0.0](https://github.com/claranet/tfwrapper/compare/v15.1.1...v16.0.0) (2026-12-22)
+
+
+### ⚠ BREAKING CHANGES
+
+* Python 3.10 is no longer supported; the minimum is 3.11.
+
+### Features
+
+* drop Python 3.10 support ([7385f11](https://github.com/claranet/tfwrapper/commit/7385f115fc23835d520252984a2fb41327796f0d))
+
+
+### Bug Fixes
+
+* **deps:** update dependency termcolor to &gt;=3.4,&lt;3.5 ([3a939e7](https://github.com/claranet/tfwrapper/commit/3a939e7522aff5299e5bd6f63975ed8e3d100d74))
+* **deps:** update dependency termcolor to &gt;=3.4,&lt;3.5 ([0003c56](https://github.com/claranet/tfwrapper/commit/0003c561eca84e1571408155cc0e3023053c6e38))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency filelock to v4 [security] ([3e0b296](https://github.com/claranet/tfwrapper/commit/3e0b296d168f668cedc2020d3356cb09e87c7422))
+* **deps:** update dependency filelock to v4 [security] ([b855a71](https://github.com/claranet/tfwrapper/commit/b855a71780c3616caca9fcba6f4794b87885349f))
+* **deps:** update dependency python to v3.15.3 ([#674](https://github.com/claranet/tfwrapper/issues/674)) ([3015c1d](https://github.com/claranet/tfwrapper/commit/3015c1d1e7dee40eaeb712a7abb28f8e73a01e62))
+* **deps:** update dependency semver to v3.1.3 [security] ([#670](https://github.com/claranet/tfwrapper/issues/670)) ([2bc4489](https://github.com/claranet/tfwrapper/commit/2bc4489ba8ec3001b069bb6a5a9c47c44cec4583))
+* **deps:** update dependency uv to v0.13.15 ([aabac29](https://github.com/claranet/tfwrapper/commit/aabac2972bf26a0047fa7181413ef872029e2116))
+* **deps:** update dependency uv to v0.13.15 ([a4462c5](https://github.com/claranet/tfwrapper/commit/a4462c535e1f2229d3597f7e153492a265fc2fb5))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#675](https://github.com/claranet/tfwrapper/issues/675)) ([c7c5021](https://github.com/claranet/tfwrapper/commit/c7c5021d1fa30791f70ad993de9268cce98b74d3))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#676](https://github.com/claranet/tfwrapper/issues/676)) ([a21db8a](https://github.com/claranet/tfwrapper/commit/a21db8a0d99b49113837c84e6dd7448c112629ff))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#677](https://github.com/claranet/tfwrapper/issues/677)) ([98c5ca6](https://github.com/claranet/tfwrapper/commit/98c5ca6ba72b752aff84b564f4a47211c42883c9))
+
 ## [15.1.1](https://github.com/claranet/tfwrapper/compare/v15.1.0...v15.1.1) (2026-12-03)
 
 
