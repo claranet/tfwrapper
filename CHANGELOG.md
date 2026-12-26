@@ -1,5 +1,12 @@
 # Changelog
 
+## [16.0.1](https://github.com/claranet/tfwrapper/compare/v16.0.0...v16.0.1) (2026-12-26)
+
+
+### Miscellaneous Chores
+
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#684](https://github.com/claranet/tfwrapper/issues/684)) ([4cc687f](https://github.com/claranet/tfwrapper/commit/4cc687f167a10f1256c511dc0d0d5f7f30c08795))
+
 ## [16.0.0](https://github.com/claranet/tfwrapper/compare/v15.1.1...v16.0.0) (2026-12-22)
 
 
